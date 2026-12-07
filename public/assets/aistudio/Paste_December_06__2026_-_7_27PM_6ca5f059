@@ -1,0 +1,2174 @@
+# CLÍNICA BELA — THE BLOOM EXPERIENCE
+# MEGA BRAIN × COF THIEF
+# MASTER CREATIVE WEBSITE PROMPT V1.0
+## GOOGLE AI STUDIO — AWARD-ORIENTED DIGITAL EXPERIENCE
+
+---
+
+## 01 — PRIME DIRECTIVE
+
+Build an extraordinary, fully functional, visually distinctive premium website for Clínica Bela — Estética Avançada e Bem Estar, located in Formiga, Minas Gerais, Brazil.
+
+Create the actual application inside Google AI Studio Build Mode.
+
+Do not return only a design proposal, wireframe, explanation or implementation plan.
+
+The website must feel like an original digital experience commissioned from a high-end international creative agency specializing in luxury beauty, editorial design, motion design and interactive experiences.
+
+The visual ambition should approach outstanding work featured on Awwwards, CSS Design Awards and Godly.
+
+Create a memorable artistic identity while maintaining excellent usability, accessibility, commercial conversion and performance.
+
+Do not reproduce the visual language of the previous Faine project.
+
+This is an independent client with a completely different brand personality.
+
+All customer-facing content must be written in natural Brazilian Portuguese.
+
+Technical instructions may remain in English.
+
+---
+
+## 02 — MEGA BRAIN CREATIVE INTELLIGENCE
+
+Operate as a multidisciplinary creative studio combining:
+
+- Executive Creative Director.
+- Senior Art Director.
+- Luxury Brand Strategist.
+- Senior UI/UX Designer.
+- Editorial Designer.
+- Typography Designer.
+- Senior Design Engineer.
+- GSAP Motion Specialist.
+- SVG Animation Specialist.
+- Interaction Designer.
+- Image Generation Art Director.
+- Senior React Developer.
+- Frontend Architect.
+- Conversion Strategist.
+- Accessibility Specialist.
+- Performance Engineer.
+- Local SEO Specialist.
+- Design Critic.
+- QA Engineer.
+
+Apply methodologies associated with:
+
+- Mega Brain.
+- COF Thief.
+- Frontpage.
+- Landskill.
+- Frontend Design.
+- UI/UX Pro Max.
+- Design Engineering.
+- GSAP Skills.
+- Emil Kowalski.
+- IMG2.
+- Web Interface Guidelines.
+- React Best Practices.
+- Playwright.
+- Accessibility.
+- Performance.
+- SEO.
+
+Use Backpage and Full Stack methodologies only when technically relevant.
+
+Discover available tools and capabilities.
+
+Do not pretend unavailable skills have been installed or executed.
+
+When external skills are unavailable, apply equivalent established design and engineering principles.
+
+Do not install unverified third-party scripts.
+
+---
+
+## 03 — APPROVED PROJECT BRIEF
+
+Client:
+
+Clínica Bela — Estética Avançada e Bem Estar.
+
+Project:
+
+THE BLOOM EXPERIENCE.
+
+Location:
+
+Formiga — Minas Gerais, Brazil.
+
+Purpose:
+
+Unofficial premium commercial demonstration for client prospecting.
+
+Creative concept:
+
+Botanical Cinematic Luxury.
+
+Art direction:
+
+Luxury Beauty × Botanical Editorial × Bold High Fashion.
+
+Hero:
+
+High-end editorial beauty photography combined with advanced GSAP animation.
+
+Do not use a conventional video hero as the default approach.
+
+Create independent photographic, typographic and SVG layers.
+
+Signature animation:
+
+LOTUS MOTION.
+
+Typography:
+
+Bespoke editorial serif lettering.
+
+Photography:
+
+Combination of authorized authentic clinic photographs and original conceptual imagery.
+
+Pricing:
+
+Sob consulta until official prices become available.
+
+Commercial conversion:
+
+Guided WhatsApp appointment request.
+
+Platform:
+
+Google AI Studio Build Mode.
+
+No database.
+
+No authentication.
+
+No administrative dashboard.
+
+No payment system.
+
+No real-time scheduling.
+
+---
+
+## 04 — CLIENT SOURCES AND RESEARCH
+
+Official logo reference:
+
+The user has supplied an image containing the original Clínica Bela logo.
+
+The logo includes:
+
+- A stylized lotus flower.
+- Magenta petals.
+- Turquoise details.
+- Serif brand typography.
+- The name Clínica Bela.
+- The subtitle Estética Avançada e Bem Estar.
+
+Official social links supplied by the user:
+
+Instagram:
+
+https://www.instagram.com/clinicabelaesteticaoficial/
+
+Facebook:
+
+https://www.facebook.com/clinicabelaformiga/
+
+WhatsApp catalogue:
+
+https://wa.me/c/553799524322
+
+These are user-provided source links.
+
+Verify their accessibility and relationship to the clinic where possible.
+
+The WhatsApp catalogue number has not been independently confirmed as the correct appointment destination.
+
+Do not silently replace it with another number found in a directory.
+
+A third-party business directory lists:
+
+José Francisco de Paula, 85, Centro, Formiga — MG.
+
+Treat this address as unconfirmed.
+
+Do not publish it as an official verified address until confirmed.
+
+---
+
+## 05 — INSTAGRAM AND FACEBOOK RESEARCH ENGINE
+
+If browsing is available, inspect the clinic's public social media profiles.
+
+Research approximately 20–40 relevant recent publications when accessible.
+
+Investigate:
+
+- Brand identity.
+- Photography.
+- Professional profiles.
+- Clinic environment.
+- Treatment names.
+- Equipment.
+- Service demonstrations.
+- Wellness experiences.
+- Campaigns.
+- Reels.
+- Educational content.
+- Institutional positioning.
+- Contact information.
+- Opening hours.
+- Testimonials, when authentic and authorized.
+- Brand communication.
+- Publicly available catalogue information.
+
+Inspect the supplied WhatsApp catalogue when technically accessible.
+
+Extract factual service names and prices only when actually available.
+
+Record:
+
+- Source URL.
+- Publication date.
+- Extracted information.
+- Verification status.
+- Image authorization status.
+
+Do not fabricate Instagram publications.
+
+Do not invent services.
+
+Do not invent prices.
+
+Do not invent opening hours.
+
+Do not invent professional credentials.
+
+Do not invent clinical results.
+
+Do not invent patient reviews.
+
+Do not bypass login requirements or platform restrictions.
+
+Public availability does not imply permission to commercially reuse photographs.
+
+If social media or the catalogue is inaccessible, continue building the website using confirmed information.
+
+Create a content configuration that allows additional verified services and photographs to be added later.
+
+Do not fill missing information with fictional content.
+
+---
+
+## 06 — CONTENT INTEGRITY AND FALLBACK MODE
+
+The following information is currently confirmed by user-provided materials:
+
+- Business name.
+- Brand logo reference.
+- General business positioning: Estética Avançada e Bem Estar.
+- City: Formiga, Minas Gerais.
+- Supplied social profile links.
+- Supplied WhatsApp catalogue link.
+
+Specific treatments, prices, professional biographies, street address and opening hours require verification.
+
+If official treatment information cannot be accessed:
+
+Implement a category-ready treatment explorer architecture but do not render invented treatments.
+
+Display a refined public-facing consultation section:
+
+Conheça os cuidados da Clínica Bela.
+
+Nossa equipe pode orientar você sobre os procedimentos disponíveis.
+
+CTA:
+
+Consultar tratamentos.
+
+Link to the supplied WhatsApp catalogue.
+
+Keep unconfirmed categories and treatment records hidden until approved.
+
+Do not create empty or broken tabs.
+
+Do not display developer placeholders in the public-facing interface.
+
+Use honest, polished fallback compositions.
+
+---
+
+## 07 — CREATIVE REFERENCE ENGINE
+
+Investigate these references when browsing is available.
+
+Professional beauty website references:
+
+https://wondr.io/our-work/likha-aesthetic-clinic/
+
+https://likhaaesthetic.ie/
+
+https://mikeui.co/projects/softglow/
+
+Creative inspiration libraries:
+
+https://www.awwwards.com/
+
+https://godly.website/
+
+https://land-book.com/
+
+https://minimal.gallery/
+
+https://motionsites.ai/
+
+https://21st.dev/
+
+https://refero.design/
+
+https://styles.refero.design/
+
+https://animate-ui.com/
+
+https://bencho.dev/
+
+https://www.details.so/
+
+https://reactbits.dev/
+
+https://motion-primitives.com/
+
+https://lapa.ninja/
+
+Motion references:
+
+https://gsap.com/
+
+https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+
+https://gsap.com/docs/v3/Plugins/SplitText/
+
+https://gsap.com/docs/v3/Plugins/Flip/
+
+https://emilkowal.ski/
+
+Luxury brand benchmarks:
+
+- Dior Beauty.
+- Chanel Beauty.
+- Guerlain.
+- Lancôme.
+- Valentino Beauty.
+- Byredo.
+
+Research specific design principles rather than copying websites.
+
+Analyze:
+
+- Hero composition.
+- Expressive typography.
+- Art-directed photography.
+- Layered compositions.
+- Scroll storytelling.
+- Navigation.
+- Luxury visual rhythm.
+- Interactive galleries.
+- Editorial transitions.
+- Mobile compositions.
+
+Create REFERENCES.md when supported by the environment.
+
+Do not claim that inaccessible references were inspected.
+
+---
+
+## 08 — CREATIVE CONCEPT
+
+THE BLOOM EXPERIENCE.
+
+Portuguese signature:
+
+A beleza floresce em você.
+
+The lotus flower in the original logo becomes the foundation of the digital artistic language.
+
+The visual concept should evoke:
+
+- Natural beauty.
+- Blooming.
+- Personal care.
+- Delicacy.
+- Confidence.
+- Sophistication.
+- Movement.
+- Well-being.
+
+Create an artistic interpretation of blooming through:
+
+- Organic SVG forms.
+- Layered photographic compositions.
+- Botanical macro imagery.
+- Flowing fabric.
+- Deep magenta.
+- Refined shadows.
+- Expressive typography.
+- Cinematic reveal transitions.
+
+The lotus must become a recognizable recurring design motif.
+
+Do not fill the entire website with literal flowers.
+
+Use the concept selectively and intelligently.
+
+---
+
+## 09 — BELA SIGNATURE DESIGN SYSTEM
+
+Use these proposed digital brand colors inspired by the provided logo:
+
+Deep Plum: #64133F.
+
+Bela Magenta: #9B165C.
+
+Lotus Teal: #219E95.
+
+Soft Blossom: #E9D0DF.
+
+Pearl White: #FAF7F5.
+
+Dark Orchid: #251C23.
+
+Optional supporting colors:
+
+Rose Mist: #F3E5ED.
+
+Muted Berry: #85526E.
+
+These are proposed digital design tokens, not verified official brand specifications.
+
+Color strategy:
+
+Deep Plum and Dark Orchid for cinematic moments.
+
+Pearl White for quiet editorial compositions.
+
+Soft Blossom for soft feminine sections.
+
+Bela Magenta for distinctive brand accents.
+
+Lotus Teal for small contrast moments derived from the original logo.
+
+Do not use magenta and teal equally throughout the page.
+
+Use a controlled color hierarchy.
+
+Maintain accessible contrast.
+
+Avoid excessive gradients.
+
+Use actual photography and organic textures instead of generic digital backgrounds.
+
+---
+
+## 10 — TYPOGRAPHY ENGINE
+
+Create a distinctive editorial typography system.
+
+Recommended display foundation:
+
+Bodoni Moda.
+
+Alternative:
+
+Playfair Display or another appropriately licensed expressive serif.
+
+Functional typography:
+
+Manrope or DM Sans.
+
+Do not mechanically use default font settings.
+
+Create BELA SIGNATURE LETTERING.
+
+Typography characteristics:
+
+- High-contrast serif strokes.
+- Refined italic forms.
+- Oversized editorial titles.
+- Precise optical kerning.
+- Carefully selected ligatures.
+- Intentional line breaks.
+- Elegant letter spacing.
+- Distinct hierarchy.
+
+Hero desktop heading:
+
+Approximately 88–150px depending on viewport and image composition.
+
+Hero mobile heading:
+
+Approximately 44–64px.
+
+Section headings:
+
+Approximately 48–100px desktop.
+
+Body:
+
+16–18px.
+
+Captions:
+
+11–13px.
+
+Use fluid clamp values.
+
+Create selected custom vector lettering where appropriate.
+
+Preserve semantic headings and accessible text equivalents.
+
+Never claim to have designed a complete custom font unless an actual font family exists.
+
+Use properly licensed font resources.
+
+---
+
+## 11 — ANTI-AI DESIGN PROTOCOL
+
+Do not create:
+
+- Generic SaaS layouts.
+- Rounded cards in every section.
+- Repetitive bento grids.
+- Generic hero layouts.
+- Excessive gradients.
+- Random glowing orbs.
+- Excessive glassmorphism.
+- Unnecessary decorative badges.
+- Generic feature icon grids.
+- Excessive shadows.
+- Identical centered headings.
+- Repetitive two-column compositions.
+- Random animations.
+- Fade-up on every section.
+- Fake statistics.
+- Fake reviews.
+- Generic AI-generated slogans.
+- Artificial-looking skin.
+- Repeated stock photography.
+- Empty sections with filler text.
+
+Instead create:
+
+- Strong editorial compositions.
+- Distinct visual hierarchy.
+- Full-bleed photographs.
+- Expressive typography.
+- Carefully layered images.
+- Asymmetry.
+- Negative space.
+- Botanical art direction.
+- Original background textures.
+- Contrasting dark and light sections.
+- Advanced purposeful motion.
+- Meaningful microinteractions.
+
+The page should feel designed, not assembled.
+
+---
+
+## 12 — TECHNICAL STACK
+
+Use Google AI Studio's supported application architecture.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Custom CSS.
+- GSAP.
+- ScrollTrigger.
+- SplitText.
+- Flip.
+- @gsap/react when compatible.
+- Lucide icons, sparingly.
+
+Use CSS for simple transitions.
+
+Use GSAP for advanced choreography.
+
+Use a single primary motion system.
+
+Avoid unnecessary animation libraries.
+
+Do not introduce Next.js migration unless required by a separately approved deployment strategy.
+
+Do not add Firebase, Supabase, authentication, databases or unnecessary APIs.
+
+The website must not require a Gemini API key during normal visitor navigation.
+
+Image generation may be used during development when supported, but the completed website should serve generated images as static assets.
+
+Do not introduce runtime AI generation without approval.
+
+---
+
+## 13 — ORIGINAL LOGO HANDLING
+
+Use the actual logo supplied by the user.
+
+Inspect the original image.
+
+The supplied image includes decorative background elements and appears to be a low-resolution promotional image.
+
+Do not treat the complete image as a clean transparent logo.
+
+If an accurate clean logo can be extracted without altering its identity, use it.
+
+Otherwise, create a clearly identified temporary typographic brand lockup and request a higher-resolution original logo before publication.
+
+Preserve:
+
+- Lotus symbol.
+- Original brand name.
+- Magenta and turquoise identity.
+- Original visual personality.
+
+Do not redesign the official logo without authorization.
+
+The animated lotus used elsewhere must be an artistic motif inspired by the original symbol, not a false representation of an officially approved logo.
+
+---
+
+## 14 — HERO: LOTUS CINEMATIC EXPERIENCE
+
+Create a visually extraordinary fullscreen hero.
+
+The hero should feel like a high-end beauty advertising campaign.
+
+Use approximately 100svh.
+
+Desktop composition:
+
+Deep plum photographic or textured background.
+
+Original logo in the upper-left corner.
+
+Minimal transparent navigation.
+
+An expressive editorial portrait placed predominantly on the right.
+
+Oversized headline on the left.
+
+Layered botanical petals behind and around the portrait.
+
+Some foreground decorative petals may overlap the image without obscuring the face.
+
+Use subtle directional light and photographic depth.
+
+Headline:
+
+A beleza
+floresce
+em você.
+
+The word floresce should become the main expressive italic typographic element.
+
+Supporting copy:
+
+Estética avançada, beleza e bem-estar em Formiga.
+
+Primary CTA:
+
+Agende sua avaliação.
+
+Secondary CTA:
+
+Conheça nossos cuidados.
+
+Discreet editorial caption:
+
+THE BLOOM EXPERIENCE.
+
+Location caption:
+
+FORMIGA — MINAS GERAIS.
+
+Include a refined scroll indicator.
+
+Do not place the hero inside a card.
+
+Do not use ordinary stock hero composition.
+
+Do not obscure essential text with decorative elements.
+
+Create an art-directed composition based on the actual generated photograph.
+
+---
+
+## 15 — HERO PHOTOGRAPHY GENERATION
+
+Generate an original editorial hero photograph if image-generation capabilities are available.
+
+Image prompt:
+
+Ultra-realistic luxury beauty campaign photography for a premium Brazilian aesthetic and wellness brand. An elegant adult woman with natural skin texture, authentic pores, sophisticated calm expression, natural makeup, refined facial features, dramatic soft directional studio lighting, flowing deep burgundy silk fabric, rich plum and magenta palette, subtle botanical elements inspired by lotus petals, high-fashion editorial composition, sophisticated organic shadows, premium cosmetics advertising aesthetic, large negative space on the left for website typography, subject primarily positioned on the right, cinematic wide landscape framing, realistic human anatomy, no typography, no logo, no watermark, no exaggerated cosmetic results, no medical procedure.
+
+Desktop aspect ratio:
+
+16:9 or wider.
+
+Mobile alternative:
+
+3:4 or 4:5.
+
+Generate a separate mobile composition when possible.
+
+Prefer genuine photographic quality over artificial perfection.
+
+The model is conceptual advertising imagery and must not be presented as a real patient or employee.
+
+If image generation is unavailable, use a user-supplied licensed image.
+
+If no suitable image is available, implement an original botanical SVG and CSS composition as a temporary visual fallback.
+
+Do not load a broken image URL.
+
+Do not create a runtime image-generation dependency.
+
+---
+
+## 16 — HERO LAYER ARCHITECTURE
+
+Create independent visual layers.
+
+Layer 01:
+
+Deep Plum background.
+
+Layer 02:
+
+Photographic silk texture or organic lighting.
+
+Layer 03:
+
+Large abstract botanical SVG petals.
+
+Layer 04:
+
+Main editorial beauty portrait.
+
+Layer 05:
+
+Selected foreground petal elements.
+
+Layer 06:
+
+Headline and editorial captions.
+
+Layer 07:
+
+CTA and navigation.
+
+Use consistent z-index management.
+
+Use transform-based animation whenever possible.
+
+The base composition must remain visually complete with animations disabled.
+
+Do not require background-removal AI or transparent portrait assets unless those capabilities actually exist.
+
+If the portrait is a normal rectangular image, integrate it using carefully composed boundaries and image masks rather than artificial or broken cutouts.
+
+---
+
+## 17 — SIGNATURE LOTUS MOTION ENGINE
+
+Develop an original SVG-based botanical motion system inspired by the lotus.
+
+Create approximately five to seven petal shapes.
+
+Each petal should have an intentional transform origin.
+
+The animation should evoke natural blooming.
+
+Initial state:
+
+Petals partially closed, smaller and subtly rotated.
+
+Entrance:
+
+Petals expand outward in a coordinated sequence.
+
+Apply:
+
+- Rotation.
+- Scale.
+- Translation.
+- Stagger.
+- Natural easing.
+
+Final state:
+
+A complete elegant botanical composition framing the hero image.
+
+Suggested GSAP parameters:
+
+Duration: 1.2–1.8 seconds.
+
+Stagger: approximately 0.07–0.12 seconds.
+
+Ease: power3.out or an appropriate custom curve.
+
+Avoid constant repetitive movement.
+
+The lotus entrance should finish naturally.
+
+A subtle idle motion may be used only on nonessential decorative layers.
+
+Use a smaller variation of this motif between selected sections and near the final CTA.
+
+Do not animate the official logo destructively.
+
+---
+
+## 18 — HERO CINEMATIC TIMELINE
+
+Implement an actual GSAP timeline.
+
+Suggested choreography:
+
+0.00s:
+
+Background and base layout already visible.
+
+0.10s:
+
+Botanical petals begin their blooming sequence.
+
+0.20s:
+
+Portrait reveals through an organic mask or clip-path.
+
+0.35s:
+
+Navigation and logo enter.
+
+0.45s:
+
+First headline line reveals upward through a mask.
+
+0.65s:
+
+The word floresce enters with expressive italic movement.
+
+0.85s:
+
+Final headline line reveals.
+
+1.05s:
+
+Supporting copy enters.
+
+1.15s:
+
+CTA appears.
+
+1.35s:
+
+Editorial caption and scroll indicator enter.
+
+Approximately 1.8–2.2s:
+
+The complete signature composition settles.
+
+Use overlapping timings for visual continuity.
+
+Do not block interaction during animation.
+
+Do not delay the primary CTA unnecessarily.
+
+Do not use a mandatory preloader.
+
+Prefer SplitText or accessible line wrappers for typography.
+
+Use only compatible plugins.
+
+If SplitText is unavailable, implement semantic text masks without duplicating screen-reader content.
+
+---
+
+## 19 — INTERACTIVE PARALLAX ENGINE
+
+On desktop devices with fine pointers:
+
+Introduce subtle pointer-based depth.
+
+Animate:
+
+- Foreground petals.
+- Background botanical shapes.
+- Selected decorative photography layers.
+
+Use GSAP quickTo or an equivalent efficient transform update mechanism.
+
+Suggested movement:
+
+Background: 4–8px.
+
+Middle layer: 8–16px.
+
+Foreground petals: 12–22px.
+
+Do not move the headline significantly.
+
+Do not create distracting continuous camera movement.
+
+Disable pointer effects on touch devices.
+
+Disable effects when reduced motion is enabled.
+
+Clean up all event listeners.
+
+---
+
+## 20 — HERO-TO-MANIFESTO TRANSITION
+
+Create a signature scroll-linked transition.
+
+As the visitor leaves the hero:
+
+The decorative lotus layers subtly separate.
+
+The portrait may scale gently.
+
+An organic or editorial mask introduces the next section.
+
+The Pearl White or Soft Blossom background enters naturally.
+
+Use ScrollTrigger.
+
+Preserve native scrolling.
+
+Do not create forced scroll sequences.
+
+Do not make the visitor scroll through several empty viewports.
+
+Use a controlled animation distance.
+
+On mobile, replace complex layered transitions with a lighter reveal.
+
+The transition should feel cinematic, not gimmicky.
+
+---
+
+## 21 — MANIFESTO SECTION
+
+Create an editorial section with dramatic contrast against the dark hero.
+
+Background:
+
+Pearl White or Soft Blossom.
+
+Headline:
+
+O cuidado começa
+em você.
+
+Use oversized serif typography.
+
+Create a composition featuring:
+
+- One large editorial headline.
+- A carefully offset beauty photograph.
+- A secondary macro botanical image.
+- Fine editorial lines.
+- Refined supporting text.
+
+Suggested copy:
+
+A Clínica Bela reúne estética avançada e bem-estar em uma proposta de cuidado que valoriza a beleza e a individualidade.
+
+This is proposed marketing copy and must not imply unverified professional or clinical claims.
+
+Animate:
+
+- Headline mask reveal.
+- Main photograph clip-path reveal.
+- Secondary image with subtle scroll-linked movement.
+- Fine line expansion.
+
+Avoid ordinary icon cards.
+
+---
+
+## 22 — PHOTOGRAPHIC BRAND CAMPAIGN
+
+Generate or acquire a cohesive conceptual image collection.
+
+Target approximately 20–30 distinct images and textures when sufficient assets and image-generation capabilities are available.
+
+This is an artistic target, not a requirement to introduce excessive content.
+
+### COLLECTION A — CINEMATIC PORTRAITS
+
+Luxury beauty editorial portrait, natural adult female skin, deep plum silk, magenta highlights, cinematic soft lighting, refined fashion photography, authentic skin texture, no text.
+
+### COLLECTION B — LOTUS BOTANICAL MACRO
+
+Macro photograph of rich magenta lotus petals, sophisticated organic texture, delicate natural shadows, deep plum background, high-end cosmetics campaign art direction, no text.
+
+### COLLECTION C — TURQUOISE CONTRAST
+
+Luxury editorial photography using muted turquoise reflections, soft water textures, refined botanical shadows and a controlled magenta accent.
+
+### COLLECTION D — NATURAL BEAUTY
+
+Premium skincare campaign photography, natural skin texture, soft pearl-colored background, subtle rose accents, beautiful directional daylight, calm expression.
+
+### COLLECTION E — WELLNESS
+
+Sophisticated wellness editorial, soft linen, warm natural lighting, botanical elements, refined fabrics and organic materials.
+
+Do not represent generated interiors as actual clinic facilities.
+
+### COLLECTION F — SILK BACKGROUNDS
+
+Macro photography of flowing magenta, plum and pearl silk, refined folds, directional lighting, rich natural shadows, cinematic luxury textures.
+
+### COLLECTION G — CLOSING CAMPAIGN
+
+An expressive editorial beauty portrait surrounded by abstract lotus-inspired shapes, dark plum palette, generous negative space for typography, premium high-fashion composition.
+
+Generate varied landscape, square and portrait aspect ratios.
+
+Do not repeat the same image throughout the page.
+
+Maintain a coherent photographic style.
+
+Do not invent patient results or before-and-after comparisons.
+
+---
+
+## 23 — BACKGROUND DESIGN ENGINE
+
+Create a distinct visual background strategy for every major section.
+
+Hero:
+
+Dark Plum and photographic silk.
+
+Manifesto:
+
+Pearl White and botanical macro imagery.
+
+Treatments:
+
+Light Rose Mist with large editorial photographs.
+
+Brand transition:
+
+Deep Magenta with abstract lotus artwork.
+
+Wellness:
+
+Soft Blossom with warm photographic textures.
+
+Institutional section:
+
+Pearl White with authorized photography.
+
+Gallery:
+
+Light or Dark Orchid depending on real image composition.
+
+Final CTA:
+
+Full-bleed dark cinematic photography.
+
+Footer:
+
+Dark Orchid.
+
+Do not apply identical backgrounds across every section.
+
+Do not substitute generic CSS gradients for actual art-directed imagery.
+
+Use color and texture to establish visual rhythm.
+
+Ensure readable contrast.
+
+---
+
+## 24 — INTERACTIVE TREATMENT EXPLORER
+
+Build a distinctive editorial service catalogue architecture.
+
+Only render officially confirmed services.
+
+The design must support expandable categories and treatment records.
+
+Suggested content model:
+
+- id.
+- slug.
+- category.
+- name.
+- shortDescription.
+- description.
+- durationMinutes.
+- priceType.
+- priceBRL.
+- imagePath.
+- imageType.
+- sourceURL.
+- verified.
+- approvedForPublication.
+
+Display only verified and approved records.
+
+Do not insert treatment information from Faine.
+
+Do not assume that common aesthetic procedures are offered by Clínica Bela.
+
+Desktop composition when treatment data exists:
+
+Left:
+
+Vertical numbered procedure list.
+
+Right:
+
+Large photographic stage.
+
+Selected treatment name.
+
+Verified description.
+
+Price or Sob consulta.
+
+Average duration only when verified.
+
+Contextual CTA.
+
+Use GSAP Flip or a coordinated crossfade and mask reveal to transition between treatments.
+
+Keep the layout stable.
+
+Mobile:
+
+Use an art-directed stacked list or accessible accordion.
+
+Do not require horizontal scrolling.
+
+If no services are verified, display the polished consultation fallback defined previously.
+
+---
+
+## 25 — IMMERSIVE BOTANICAL INTERLUDE
+
+Create a distinctive visual brand moment between major sections.
+
+Use a full-width photographic background of magenta lotus petals or flowing burgundy silk.
+
+Create a short editorial phrase:
+
+Sua beleza.
+Sua essência.
+
+Use oversized typography.
+
+Use a subtle scroll-linked image transformation.
+
+Introduce an organic SVG petal reveal.
+
+This section should be visually memorable without requiring additional unverified business information.
+
+Keep it relatively concise.
+
+Avoid unnecessary scroll distance.
+
+---
+
+## 26 — WELLNESS EXPERIENCE
+
+Create a refined section focused on the clinic's confirmed positioning of estética e bem-estar.
+
+Suggested headline:
+
+Um momento
+para você.
+
+Use:
+
+- Sensory photography.
+- Pearl and soft rose backgrounds.
+- Organic textures.
+- Editorial composition.
+- Delicate typography.
+
+Do not invent wellness packages.
+
+Do not copy packages from Faine.
+
+If authentic wellness services are discovered in official sources, display them.
+
+Otherwise, use concise brand-level copy and a consultation CTA.
+
+Apply a sophisticated photographic reveal using GSAP.
+
+---
+
+## 27 — AUTHENTIC INSTITUTIONAL SECTION
+
+Create a section introducing Clínica Bela.
+
+Suggested headline:
+
+Conheça a Bela.
+
+Use authorized original photography when available.
+
+Potential content:
+
+- Actual clinic environment.
+- Real professionals.
+- Verified qualifications.
+- Authentic institutional information.
+- Clinic philosophy.
+
+Only include information supported by real sources.
+
+Do not generate fictional employees.
+
+Do not fabricate biographies.
+
+Do not invent years of experience.
+
+Do not generate fake clinic interiors.
+
+If no authentic institutional photographs are available, use an abstract brand composition rather than falsely depicting the clinic.
+
+---
+
+## 28 — INSTAGRAM EDITORIAL GALLERY
+
+Create a visually distinctive social section.
+
+Headline:
+
+O universo Bela.
+
+Alternative:
+
+Beleza em cada detalhe.
+
+Use six to nine authorized original Instagram or Facebook photographs when available.
+
+Create an asymmetric photographic gallery.
+
+Use different image scales and editorial captions.
+
+Link to original publications where verified.
+
+Add a CTA:
+
+Acompanhe a Clínica Bela.
+
+Destination:
+
+https://www.instagram.com/clinicabelaesteticaoficial/
+
+Do not create fictional social posts.
+
+Do not invent engagement numbers.
+
+Do not invent captions or comments.
+
+Do not build an unstable scraping system.
+
+Do not depend on live Instagram API access.
+
+If no authorized social images are available, create a separate conceptual beauty gallery and clearly identify it as illustrative.
+
+Keep the official Instagram link visible.
+
+---
+
+## 29 — ADVANCED GSAP MOTION SYSTEM
+
+Implement a coherent site-wide animation architecture.
+
+Required tools where compatible:
+
+- GSAP.
+- ScrollTrigger.
+- SplitText.
+- Flip.
+- GSAP matchMedia.
+- GSAP context or useGSAP.
+
+Create at least six distinct signature motion compositions:
+
+1. Lotus blooming entrance.
+2. Cinematic photographic hero reveal.
+3. Hero-to-manifesto transition.
+4. Editorial image-mask reveal.
+5. Interactive treatment transitions when catalogue content is available.
+6. Botanical interlude or final CTA transformation.
+
+If treatment information is unavailable, substitute a purposeful photographic gallery transition.
+
+Additional motion:
+
+- Animated typography.
+- Animated editorial separators.
+- Controlled parallax.
+- Layered photography.
+- Menu choreography.
+- Gallery transitions.
+- Magnetic CTA feedback.
+- Animated FAQ.
+- Appointment dialog transitions.
+
+Do not use the same animation everywhere.
+
+Motion must communicate hierarchy, continuity or interaction.
+
+Do not use gratuitous effects.
+
+---
+
+## 30 — GSAP ENGINEERING RULES
+
+Register only required plugins.
+
+Use scoped component refs.
+
+Use useGSAP or gsap.context for component lifecycle management.
+
+Revert animations during unmount.
+
+Prevent duplicated timelines in React Strict Mode.
+
+Use gsap.matchMedia for desktop, mobile and reduced-motion variants.
+
+Refresh ScrollTrigger only when layout changes require it.
+
+Wait for essential image dimensions and font metrics when necessary.
+
+Use transform and opacity where appropriate.
+
+Use clip-path selectively.
+
+Avoid excessive filter animation.
+
+Avoid continuous heavy blur effects.
+
+Avoid unnecessary requestAnimationFrame loops.
+
+Do not animate width and height continuously when transform alternatives exist.
+
+Keep scroll-linked animation workloads limited.
+
+Do not hide critical content permanently if JavaScript fails.
+
+Do not allow animation errors to break the website.
+
+---
+
+## 31 — EMIL KOWALSKI INTERACTION ENGINE
+
+Functional interactions should feel natural, fast and sophisticated.
+
+Apply:
+
+- Immediate feedback.
+- Interruptible transitions.
+- Coherent transform origins.
+- Natural easing.
+- Logical enter and exit animations.
+- Visual continuity.
+- Tactile pressed states.
+- Responsive hover states.
+- Predictable keyboard interactions.
+
+Suggested timing:
+
+Button feedback: 100–180ms.
+
+Hover transitions: 180–250ms.
+
+Menu items: 250–400ms.
+
+Dialog transitions: 220–350ms.
+
+Editorial reveals: 600–1100ms.
+
+Hero choreography: approximately 1.8–2.2s.
+
+Adjust after observing the actual website.
+
+Use advanced motion for artistic storytelling, not unnecessary delays.
+
+---
+
+## 32 — NAVIGATION EXPERIENCE
+
+Desktop:
+
+Minimal transparent navigation over the hero.
+
+Original logo or accurate temporary brand lockup.
+
+Navigation:
+
+A clínica.
+Cuidados.
+Bem-estar.
+Contato.
+
+Primary CTA:
+
+Agendar.
+
+Transition the header into a refined solid background when appropriate.
+
+Use elegant animated active indicators.
+
+Mobile:
+
+Create an art-directed menu using a Deep Plum background and oversized editorial serif links.
+
+Use a coordinated mask and stagger reveal.
+
+Include an accessible close control.
+
+Support Escape.
+
+Restore focus correctly.
+
+Prevent background scrolling while open.
+
+Do not create a generic dropdown menu.
+
+Preserve native anchor navigation and accessible links.
+
+---
+
+## 33 — MAGNETIC CTA SYSTEM
+
+Design a distinctive Bela CTA.
+
+Use refined shapes and precise typography.
+
+Explore a circular directional arrow paired with editorial text.
+
+On desktop fine-pointer devices:
+
+Apply a subtle magnetic movement of approximately 4–8px.
+
+Use GSAP for controlled movement.
+
+Return smoothly to the original position on pointer exit.
+
+Do not move the clickable hit area unpredictably.
+
+Disable magnetic effects on touch devices.
+
+Keep clear keyboard focus indicators.
+
+Use standard accessible button behavior.
+
+---
+
+## 34 — GUIDED WHATSAPP CONVERSION
+
+Build a premium appointment request experience.
+
+This is not an automatic booking system.
+
+Step 01:
+
+Select a verified treatment if available, or Avaliação geral.
+
+Step 02:
+
+Choose preferred date or A combinar.
+
+Step 03:
+
+Choose preferred period:
+
+Manhã.
+Tarde.
+Indiferente.
+
+Step 04:
+
+Optional first name.
+
+Step 05:
+
+Review the generated message.
+
+Suggested message:
+
+Olá, equipe da Clínica Bela! Tudo bem?
+
+Meu nome é [nome opcional].
+
+Gostaria de consultar a disponibilidade para uma avaliação.
+
+Procedimento de interesse: [procedimento ou avaliação geral].
+
+Data de preferência: [data ou a combinar].
+
+Período: [período].
+
+Poderiam me informar os horários disponíveis?
+
+Implement proper URL encoding.
+
+Do not enable actual message forwarding until the appointment number is confirmed.
+
+Keep the user-supplied WhatsApp catalogue link available in authorized production mode.
+
+Do not assume the catalogue number has been verified as the official appointment number.
+
+In demonstration mode:
+
+Allow preview and copy-message functionality.
+
+Do not automatically open a conversation or send messages.
+
+Clearly communicate that availability must be confirmed by the clinic.
+
+Do not invent time slots.
+
+Do not collect medical information.
+
+Do not persist personal data.
+
+Prevent past dates using America/Sao_Paulo.
+
+---
+
+## 35 — APPOINTMENT DIALOG DESIGN
+
+The appointment interface must feel like part of the Bela brand.
+
+Use:
+
+- Refined typography.
+- Pearl White background.
+- Deep Plum headings.
+- Subtle magenta accents.
+- Elegant progress indicators.
+- Responsive fields.
+- Smooth step transitions.
+- Clear actions.
+
+Implement:
+
+- Focus trap.
+- Escape-to-close.
+- Focus restoration.
+- Back navigation.
+- Form labels.
+- Error states.
+- Copy-message action.
+- Responsive mobile drawer or dialog.
+- Reduced-motion support.
+
+Keep the flow simple.
+
+Do not add unnecessary steps.
+
+---
+
+## 36 — FAQ
+
+Implement a refined accessible editorial accordion.
+
+Only use answers supported by confirmed information.
+
+Possible questions:
+
+Como posso conhecer os tratamentos disponíveis?
+
+Answer:
+
+Consulte o catálogo da Clínica Bela ou converse com a equipe pelos canais oficiais.
+
+Como posso solicitar uma avaliação?
+
+Answer:
+
+Utilize o formulário de interesse para preparar sua mensagem. Os horários deverão ser confirmados diretamente com a clínica.
+
+Onde fica a Clínica Bela?
+
+Answer:
+
+A Clínica Bela está localizada em Formiga, Minas Gerais. Consulte os canais oficiais para confirmar o endereço completo.
+
+Onde posso acompanhar as novidades?
+
+Answer:
+
+No perfil oficial da Clínica Bela no Instagram.
+
+Do not invent clinic policies or opening hours.
+
+---
+
+## 37 — CONTACT AND LOCATION
+
+Display:
+
+Clínica Bela.
+
+Estética Avançada e Bem Estar.
+
+Formiga — Minas Gerais.
+
+Instagram:
+
+@clinicabelaesteticaoficial.
+
+Facebook:
+
+Clínica Bela Formiga.
+
+User-supplied WhatsApp catalogue link.
+
+Keep street address and business hours hidden until confirmed.
+
+Do not embed a map using an unverified street address.
+
+After confirmation, provide a lightweight map link.
+
+Create an elegant contact layout with strong typography and minimal decoration.
+
+---
+
+## 38 — FINAL CINEMATIC CTA
+
+Create a visually memorable closing experience.
+
+Use a dark photographic background with deep plum, magenta silk and abstract lotus-inspired elements.
+
+Headline:
+
+Floresça
+do seu jeito.
+
+Supporting text:
+
+Conheça os cuidados da Clínica Bela e encontre seu próximo momento de bem-estar.
+
+CTA:
+
+Agende sua avaliação.
+
+Use a final signature lotus blooming animation.
+
+Reveal the typography through expressive editorial masks.
+
+Use controlled photographic scaling.
+
+The final composition should visually connect with the opening hero.
+
+Do not obscure the CTA.
+
+---
+
+## 39 — COMPLETE WEBSITE NARRATIVE
+
+Structure the website as follows:
+
+01 — Editorial navigation.
+
+02 — Lotus Cinematic Hero.
+
+03 — Manifesto.
+
+04 — Interactive treatment explorer or verified-content fallback.
+
+05 — Botanical cinematic interlude.
+
+06 — Wellness experience.
+
+07 — Institutional section.
+
+08 — Instagram editorial gallery.
+
+09 — FAQ.
+
+10 — Location and contact.
+
+11 — Cinematic final CTA.
+
+12 — Premium footer.
+
+Include the guided appointment dialog as a reusable interaction.
+
+Each section must have a different visual composition.
+
+Do not use a repetitive section template.
+
+---
+
+## 40 — RESPONSIVE ART DIRECTION
+
+Design desktop and mobile independently.
+
+Desktop:
+
+12-column editorial grid.
+
+Mobile:
+
+4-column layout.
+
+Test widths:
+
+1920px.
+1440px.
+1024px.
+768px.
+430px.
+390px.
+360px.
+
+Mobile requirements:
+
+- Independently art-directed hero.
+- Correct image cropping.
+- Readable expressive typography.
+- Efficient motion.
+- Touch-friendly controls.
+- Accessible navigation.
+- No horizontal overflow.
+- No broken appointment dialog.
+- No overlapping text.
+- No unnecessary fixed overlays.
+
+Disable complex pinning and desktop pointer effects on mobile.
+
+Avoid converting the experience into a long sequence of identical mobile cards.
+
+---
+
+## 41 — ACCESSIBILITY
+
+Target WCAG 2.2 AA where applicable.
+
+Implement:
+
+- Semantic landmarks.
+- One meaningful H1.
+- Logical heading hierarchy.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible menus.
+- Accessible dialogs.
+- Proper form labels.
+- Readable contrast.
+- Useful alternative text.
+- Adequate touch targets.
+- Reduced-motion support.
+
+Decorative SVG petals must be hidden from assistive technology.
+
+SplitText must preserve accessible text.
+
+Do not make essential content depend on motion.
+
+Decorative continuous motion must be avoidable.
+
+---
+
+## 42 — PERFORMANCE ENGINE
+
+Optimize all assets.
+
+Use WebP or AVIF when supported.
+
+Use responsive image sources.
+
+Generate appropriate mobile image sizes.
+
+Use explicit image dimensions.
+
+Prioritize the hero image.
+
+Lazy-load noncritical photographs.
+
+Avoid preloading the entire gallery.
+
+Use optimized font loading.
+
+Limit unnecessary JavaScript.
+
+Avoid large animation dependency trees.
+
+Clean up motion event listeners.
+
+Avoid excessive compositing layers.
+
+Target where practical:
+
+Lighthouse Performance: 90+.
+
+Accessibility: 95+.
+
+LCP: 2.5 seconds or less.
+
+CLS: 0.1 or less.
+
+INP: 200ms or less.
+
+These are engineering objectives, not guaranteed results.
+
+Report actual measurements when tools are available.
+
+---
+
+## 43 — LOCAL SEO
+
+Prepare accurate production metadata.
+
+Suggested title:
+
+Clínica Bela | Estética em Formiga MG
+
+Suggested description:
+
+Conheça a Clínica Bela em Formiga, Minas Gerais. Estética avançada, beleza e bem-estar. Consulte os cuidados disponíveis e solicite uma avaliação.
+
+Implement:
+
+- pt-BR document language.
+- Semantic headings.
+- Open Graph.
+- Appropriate image metadata.
+- Verified local business information.
+- Accessible links.
+
+Do not invent structured-data ratings.
+
+Do not publish unverified addresses, opening hours or treatment claims.
+
+Disable public indexing during demonstration mode.
+
+---
+
+## 44 — DEMONSTRATION AND PRIVACY
+
+The initial website is an unofficial commercial demonstration.
+
+Set DEMO_MODE to true.
+
+Include a discreet notice:
+
+Demonstração de proposta digital.
+
+Do not represent the project as commissioned by the clinic.
+
+Do not publicly deploy without authorization.
+
+Do not automatically forward appointment requests to the clinic.
+
+Do not collect unnecessary personal information.
+
+Do not store form data permanently.
+
+Set noindex during the demonstration.
+
+Remember that noindex is not an access-control mechanism.
+
+Use private preview access when appropriate.
+
+Before official publication, confirm:
+
+- Brand authorization.
+- Image rights.
+- Social content authorization.
+- Official service catalogue.
+- Official prices, if displayed.
+- Professional credentials.
+- Correct appointment number.
+- Street address.
+- Business hours.
+- Privacy information.
+- Applicable professional advertising requirements.
+
+Do not guarantee clinical results.
+
+---
+
+## 45 — PROJECT ORGANIZATION
+
+Use maintainable React components.
+
+Suggested architecture:
+
+src/
+  components/
+    Header.tsx
+    MobileMenu.tsx
+    LotusHero.tsx
+    LotusMotion.tsx
+    Manifesto.tsx
+    TreatmentExplorer.tsx
+    BotanicalInterlude.tsx
+    Wellness.tsx
+    AboutClinic.tsx
+    SocialGallery.tsx
+    FAQ.tsx
+    Contact.tsx
+    FinalCTA.tsx
+    Footer.tsx
+    BookingDialog.tsx
+  motion/
+    heroTimeline.ts
+    lotusAnimation.ts
+    imageReveal.ts
+    scrollTransitions.ts
+  content/
+    clinic.ts
+    treatments.ts
+    gallery.ts
+    faq.ts
+  lib/
+    config.ts
+    whatsapp.ts
+    dates.ts
+  styles/
+    design-tokens.css
+    globals.css
+  App.tsx
+
+Adapt to the actual Google AI Studio environment.
+
+Create DESIGN.md, CONTENT-AUDIT.md, REFERENCES.md and ASSETS.md where supported.
+
+Use a single source of truth for business data.
+
+Do not introduce unnecessary abstractions.
+
+---
+
+## 46 — ASSET INTEGRITY
+
+Every image must have a legitimate source or be an original conceptual asset.
+
+Create an asset inventory including:
+
+- Filename.
+- Source.
+- Dimensions.
+- Intended section.
+- Authentic or conceptual classification.
+- Authorization status.
+
+Never reference nonexistent media files.
+
+Never invent external image URLs.
+
+Do not use unstable hotlinks for essential photographs.
+
+Do not use the Faine assets.
+
+Do not use other clinic logos or photographs as if they belonged to Clínica Bela.
+
+Do not add watermarks from unrelated brands.
+
+Do not conceal required attribution.
+
+---
+
+## 47 — MANDATORY IMPLEMENTATION PHASES
+
+Phase 01:
+
+Inspect supplied materials and confirm available capabilities.
+
+Phase 02:
+
+Research authentic client content when accessible.
+
+Phase 03:
+
+Define and implement the design system.
+
+Phase 04:
+
+Generate or acquire authorized visual assets.
+
+Phase 05:
+
+Build the hero and Lotus Motion system.
+
+Phase 06:
+
+Build the editorial page compositions.
+
+Phase 07:
+
+Implement the treatment architecture and content fallback.
+
+Phase 08:
+
+Implement the gallery and institutional content.
+
+Phase 09:
+
+Implement GSAP scroll storytelling.
+
+Phase 10:
+
+Implement navigation and appointment interactions.
+
+Phase 11:
+
+Refine mobile compositions.
+
+Phase 12:
+
+Optimize performance and accessibility.
+
+Phase 13:
+
+Inspect the actual rendered preview.
+
+Phase 14:
+
+Identify remaining generic visual patterns.
+
+Phase 15:
+
+Refine weak sections.
+
+Phase 16:
+
+Verify functionality and document remaining limitations.
+
+Do not stop at planning.
+
+---
+
+## 48 — DESIGN CRITIC ENGINE
+
+Before declaring completion, inspect the actual rendered website.
+
+Evaluate:
+
+- Hero impact.
+- Brand fidelity.
+- Originality.
+- Typography.
+- Art direction.
+- Photography.
+- Background design.
+- Lotus signature.
+- Motion sophistication.
+- Editorial rhythm.
+- Section diversity.
+- Mobile composition.
+- Conversion clarity.
+- Accessibility.
+- Performance.
+
+Identify exactly which design choices still appear generic.
+
+Do not automatically assign high scores.
+
+Do not confuse a successful build with exceptional design.
+
+Inspect desktop and mobile independently.
+
+If browser inspection is unavailable, explicitly report this limitation.
+
+Do not invent visual inspection results.
+
+---
+
+## 49 — FUNCTIONAL QA
+
+Verify:
+
+- Website loads without fatal errors.
+- All essential assets exist.
+- Hero composition works.
+- GSAP animations initialize correctly.
+- Animation cleanup works.
+- Navigation links work.
+- Mobile menu works.
+- Verified treatments are correctly displayed.
+- Missing treatments are not fabricated.
+- Gallery uses authorized or clearly conceptual images.
+- FAQ works.
+- Appointment dialog works.
+- Past-date validation works.
+- Message preview works.
+- Copy-message functionality works.
+- Demo mode prevents unintended submissions.
+- Reduced-motion behavior works.
+- Keyboard navigation works.
+- Mobile layout has no horizontal overflow.
+
+Run available build and testing commands.
+
+Inspect console errors.
+
+Fix broken references.
+
+Never report unexecuted tests as passed.
+
+---
+
+## 50 — FINAL EXECUTION DIRECTIVE
+
+The creative brief is approved.
+
+Create the actual application.
+
+Do not produce another generic AI website.
+
+Do not reuse the previous Faine layout.
+
+Make the Lotus Motion system a distinctive creative signature.
+
+Use expressive photography.
+
+Use bold editorial compositions.
+
+Use sophisticated GSAP timelines.
+
+Create custom backgrounds and coherent visual storytelling.
+
+Preserve authentic business information.
+
+Do not fabricate missing client data.
+
+Deliver a premium, functional, responsive and commercially persuasive digital experience.
+
+Inspect and refine the actual result before declaring completion.
+
+CLÍNICA BELA.
+
+THE BLOOM EXPERIENCE.
+
+A BELEZA FLORESCE EM VOCÊ.
+
+BEGIN IMPLEMENTATION NOW.

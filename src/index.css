@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "./styles/design-tokens.css";
+
+@theme {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-plum: #64133f;
+  --color-magenta: #9b165c;
+  --color-teal: #219e95;
+  --color-blossom: #e9d0df;
+  --color-pearl: #faf7f5;
+  --color-orchid: #251c23;
+  --color-mist: #f3e5ed;
+  --color-berry: #85526e;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bela-dark-orchid);
+    color: var(--bela-ink-dark);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bela-pearl-white);
+    color: var(--bela-ink-dark);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: var(--bela-magenta);
+    color: var(--bela-pearl-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--bela-lotus-teal);
+    outline-offset: 3px;
+  }
+}
+
+.bela-signature-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bela-hairline-dark {
+  border-color: rgba(250, 247, 245, 0.16);
+}
+
+.bela-hairline-light {
+  border-color: rgba(100, 19, 63, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

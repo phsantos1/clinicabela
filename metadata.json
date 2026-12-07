@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Bela — Estética Avançada e Bem Estar",
+  "description": "The Bloom Experience — Demonstração digital editorial para a Clínica Bela, estética avançada e bem-estar em Formiga, Minas Gerais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
