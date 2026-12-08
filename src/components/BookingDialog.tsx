@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { X, Check, Copy, ArrowLeft, ArrowRight } from "lucide-react";
+import { X, Check, Copy, ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { TREATMENTS } from "../content/treatments";
 import { CLINIC_INFO } from "../content/clinic";
 import { APP_CONFIG } from "../lib/config";
@@ -7,6 +7,7 @@ import { getTodaySaoPauloISO, isPastDateSaoPaulo } from "../lib/dates";
 import {
   PreferredPeriod,
   buildAppointmentMessage,
+  buildWhatsAppBookingUrl,
   encodeWhatsAppText,
 } from "../lib/whatsapp";
 
@@ -129,9 +130,17 @@ export const BookingDialog: React.FC<BookingDialogProps> = ({
     ]
   );
 
-  // Kept prepared with proper URL encoding for production readiness, never auto-sent in DEMO_MODE
   const encodedQuery = useMemo(
     () => encodeWhatsAppText(generatedMessage),
+    [generatedMessage]
+  );
+
+  const whatsappBookingUrl = useMemo(
+    () =>
+      buildWhatsAppBookingUrl(
+        generatedMessage,
+        CLINIC_INFO.socials.whatsappNumberE164
+      ),
     [generatedMessage]
   );
 
@@ -377,19 +386,29 @@ export const BookingDialog: React.FC<BookingDialogProps> = ({
                 Revise sua mensagem preparada
               </p>
               <p className="text-xs text-[#5D4352] mb-4">
-                Copie o texto abaixo para iniciar o contato pelos canais oficiais
-                da Clínica Bela. A disponibilidade será confirmada pela equipe.
+                Envie sua solicitação diretamente para o WhatsApp oficial da Clínica
+                Bela ({CLINIC_INFO.socials.whatsappDisplay}) ou copie o texto abaixo.
               </p>
 
-              <pre className="whitespace-pre-wrap font-sans text-xs sm:text-sm bg-white border border-[#64133F]/15 rounded-lg p-4 text-[#251C23] leading-relaxed mb-4">
+              <pre className="whitespace-pre-wrap font-sans text-xs sm:text-sm bg-white border border-[#64133F]/15 rounded-lg p-4 text-[#251C23] leading-relaxed mb-5">
                 {generatedMessage}
               </pre>
 
               <div className="flex flex-wrap items-center gap-3 mb-4">
+                <a
+                  href={whatsappBookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#64133F] text-[#FAF7F5] text-xs sm:text-sm font-medium hover:bg-[#9B165C] transition-colors cursor-pointer"
+                >
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                  <span>Enviar pelo WhatsApp</span>
+                </a>
+
                 <button
                   type="button"
                   onClick={handleCopyMessage}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#64133F] text-[#FAF7F5] text-xs sm:text-sm font-medium hover:bg-[#9B165C] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#64133F]/25 text-[#64133F] text-xs sm:text-sm font-medium hover:bg-[#F3E5ED] transition-colors cursor-pointer"
                 >
                   {copied ? (
                     <>
@@ -403,24 +422,19 @@ export const BookingDialog: React.FC<BookingDialogProps> = ({
                     </>
                   )}
                 </button>
+              </div>
 
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5D4352]">
+                <span>WhatsApp oficial: {CLINIC_INFO.socials.whatsappDisplay}</span>
                 <a
                   href={CLINIC_INFO.socials.whatsappCatalogueUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-medium text-[#64133F] underline underline-offset-4 hover:text-[#9B165C]"
+                  className="font-medium text-[#64133F] underline underline-offset-4 hover:text-[#9B165C]"
                 >
-                  Abrir catálogo oficial no WhatsApp
+                  Ver catálogo no WhatsApp
                 </a>
               </div>
-
-              {APP_CONFIG.DEMO_MODE && (
-                <p className="text-[11px] text-[#5D4352] bg-[#F3E5ED] px-3.5 py-2.5 rounded-lg leading-relaxed">
-                  Demonstração de proposta digital: o encaminhamento automático está
-                  desativado até a confirmação oficial do número de atendimento da
-                  Clínica Bela.
-                </p>
-              )}
             </div>
           )}
         </div>
@@ -438,7 +452,7 @@ export const BookingDialog: React.FC<BookingDialogProps> = ({
             </button>
           ) : (
             <span className="text-xs text-[#5D4352]">
-              Sem compromisso · Sem envio automático
+              WhatsApp {APP_CONFIG.WHATSAPP_BOOKING_DISPLAY}
             </span>
           )}
 

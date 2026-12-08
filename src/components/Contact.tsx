@@ -84,6 +84,21 @@ export const Contact: React.FC<ContactProps> = ({ onOpenBooking }) => {
 
             <div className="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span className="text-xs tracking-[0.12em] uppercase text-[#85526E]">
+                WhatsApp · Agendamentos
+              </span>
+              <a
+                href={CLINIC_INFO.socials.whatsappChatUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-display text-xl text-[#64133F] hover:text-[#9B165C]"
+              >
+                <span>{CLINIC_INFO.socials.whatsappDisplay}</span>
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div className="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span className="text-xs tracking-[0.12em] uppercase text-[#85526E]">
                 Catálogo WhatsApp
               </span>
               <a

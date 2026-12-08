@@ -15,7 +15,7 @@ export const FAQ_ITEMS: readonly FAQItem[] = [
     id: "faq-avaliacao",
     question: "Como posso solicitar uma avaliação?",
     answer:
-      "Utilize o formulário guiado em “Agendar” para escolher o cuidado de interesse, sua preferência de data e período e gerar a mensagem pronta. Como este ambiente é uma demonstração digital, os horários devem ser confirmados diretamente com a clínica.",
+      "Utilize o formulário guiado em “Agendar” para escolher o cuidado de interesse, sua preferência de data e período e enviar a mensagem pronta diretamente para o WhatsApp oficial da Clínica Bela ((37) 9952-4322).",
   },
   {
     id: "faq-localizacao",

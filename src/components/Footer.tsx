@@ -27,9 +27,6 @@ export const Footer: React.FC = () => {
             <a href="#bem-estar" className="hover:text-[#E9D0DF] transition-colors">
               Bem-estar
             </a>
-            <a href="#galeria" className="hover:text-[#E9D0DF] transition-colors">
-              Galeria
-            </a>
             <a href="#contato" className="hover:text-[#E9D0DF] transition-colors">
               Contato
             </a>
@@ -38,8 +35,8 @@ export const Footer: React.FC = () => {
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#FAF7F5]/60">
           <p>
-            Demonstração de proposta digital · Conteúdo visual conceitual e registros
-            fornecidos sujeitos à confirmação para publicação oficial.
+            {CLINIC_INFO.neighborhoodDisplay} · WhatsApp{" "}
+            {CLINIC_INFO.socials.whatsappDisplay}
           </p>
           <p className="shrink-0">
             © {new Date().getFullYear()} {CLINIC_INFO.name}

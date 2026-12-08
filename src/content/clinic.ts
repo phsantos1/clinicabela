@@ -14,12 +14,15 @@ export const CLINIC_INFO = {
   // Unconfirmed street address and hours remain omitted from public display
   addressConfirmed: false,
   hoursConfirmed: false,
-  bookingNumberConfirmed: false,
+  bookingNumberConfirmed: true,
   socials: {
     instagramHandle: "@clinicabelaesteticaoficial",
     instagramUrl: "https://www.instagram.com/clinicabelaesteticaoficial/",
     facebookLabel: "Clínica Bela Formiga",
     facebookUrl: "https://www.facebook.com/clinicabelaformiga/",
+    whatsappNumberE164: "553799524322",
+    whatsappDisplay: "(37) 9952-4322",
+    whatsappChatUrl: "https://wa.me/553799524322",
     whatsappCatalogueUrl: "https://wa.me/c/553799524322",
   },
   assets: {

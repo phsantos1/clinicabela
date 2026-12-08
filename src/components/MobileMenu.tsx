@@ -16,7 +16,6 @@ const MOBILE_LINKS = [
   { label: "A clínica", href: "#clinica" },
   { label: "Cuidados", href: "#cuidados" },
   { label: "Bem-estar", href: "#bem-estar" },
-  { label: "Galeria", href: "#galeria" },
   { label: "Perguntas", href: "#faq" },
   { label: "Contato", href: "#contato" },
 ] as const;

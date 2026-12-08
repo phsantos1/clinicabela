@@ -42,3 +42,10 @@ export function buildAppointmentMessage(input: AppointmentRequestInput): string 
 export function encodeWhatsAppText(message: string): string {
   return encodeURIComponent(message);
 }
+
+export function buildWhatsAppBookingUrl(
+  message: string,
+  phoneE164 = "553799524322"
+): string {
+  return `https://wa.me/${phoneE164}?text=${encodeWhatsAppText(message)}`;
+}
